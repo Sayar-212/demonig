@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily OS - Automation Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">Daily<span class="accent">OS</span></h1>
+            <div class="header-right">
+                <div class="datetime-display">
+                    <span id="currentDate"></span>
+                    <span id="currentTime"></span>
+                </div>
+                <button id="editFieldsBtn" class="edit-fields-btn">+ Add Fields</button>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dashboard Container -->
+    <main class="dashboard">
+        <!-- Left Column: Input Engine -->
+        <section class="input-engine">
+            <div class="glass-card">
+                <h2 class="section-title">Input Engine</h2>
+                <form id="activityForm" class="activity-form">
+                    <!-- Dynamic fields will be generated here -->
+                </form>
+            </div>
+        </section>
+
+        <!-- Right Column: Daily Ledger -->
+        <section class="daily-ledger">
+            <div class="glass-card">
+                <h2 class="section-title">Daily Ledger</h2>
+                <div class="table-container">
+                    <table class="ledger-table">
+                        <thead>
+                            <tr>
+                                <!-- Dynamic headers will be generated here -->
+                            </tr>
+                        </thead>
+                        <tbody id="ledgerBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="editFieldsModal" class="modal">
+        <div class="modal-content modal-large">
+            <h2>Edit Project Fields</h2>
+            <div id="editFieldsList"></div>
+            <button id="addFieldBtnEdit" class="btn-add">+ Add Field</button>
+            <div class="modal-actions">
+                <button id="cancelEditBtn" class="btn-secondary">Cancel</button>
+                <button id="saveFieldsBtn" class="btn-primary">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
